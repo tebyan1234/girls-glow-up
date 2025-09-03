@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Girls Glow Up ✨</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #f9c5d1, #ffe1e7);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      padding: 40px;
+    }
+
+    h1 {
+      color: #b44b72;
+      font-size: 2.5em;
+    }
+
+    .quote-box {
+      margin: 50px auto;
+      padding: 20px;
+      max-width: 600px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .quote {
+      font-size: 1.5em;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: #b44b72;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #91395c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✨ Girls Glow Up ✨</h1>
+    <p>مكانك اليومي للتحفيز والجمال 💕</p>
+  </header>
+
+  <div class="quote-box">
+    <p class="quote" id="quote">"كوني النسخة الأفضل من نفسك كل يوم 💖"</p>
+    <button onclick="newQuote()">✨ اعرضي اقتباس جديد ✨</button>
+  </div>
+
+  <script>
+    const quotes = [
+      "أنتِ كافية كما أنتِ 🌸",
+      "الثقة بالنفس هي سر الجمال الحقيقي ✨",
+      "كل يوم هو فرصة جديدة لتصبحي أفضل 💕",
+      "ابتسامتك هي أقوى مكياج ترتدينه 😍",
+      "الاهتمام بنفسك ليس أنانية، بل حب ذات 🌷",
+      "تذكري أن الراحة النفسية هي أرقى أنواع الغلو أب 🌟"
+    ];
+
+    function newQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById("quote").innerText = quotes[randomIndex];
+    }
+  </script>
+</body>
